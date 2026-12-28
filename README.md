@@ -5,7 +5,7 @@ AI-powered Student Learning Assistant
 ## About the Project
 EduGuide AI is an AI-powered educational chatbot designed to help students with programming, exam preparation, study planning, and career guidance.
 
-## Features
+ Features
 - Java and Python learning support
 - Exam preparation guidance
 - Study planning
